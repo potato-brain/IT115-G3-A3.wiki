@@ -1,3 +1,6 @@
+Source:
+https://www.theguardian.com/technology/2014/oct/02/from-windows-1-to-windows-10-29-years-of-windows-evolution
+
 Microsoft Windows has seen nine major versions since its first release in 1985. Over 29 years later, Windows looks very different but somehow familiar with elements that have survived the test of time, increases in computing power and – most recently – a shift from the keyboard and mouse to the touchscreen.
 
 Here’s a brief look at the history of Windows, from its birth at the hands of Bill Gates with Windows 1 to the [latest arrival](https://www.theguardian.com/technology/2014/sep/30/microsoft-windows-10-release) under new Microsoft chief executive Satya Nadella.
@@ -114,5 +117,3 @@ Windows 10 – despite being the ninth version of Windows – is designed to uni
 
 It won’t be available until 2015, likely after Microsoft’s Build developer conference in April, so for now Windows 8.1 is the latest version of Windows.
 
-Source:
-https://www.theguardian.com/technology/2014/oct/02/from-windows-1-to-windows-10-29-years-of-windows-evolution
