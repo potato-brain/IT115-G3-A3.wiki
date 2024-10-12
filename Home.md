@@ -6,10 +6,10 @@ This is a test page for Team 3 Asignment #3: Building a wiki page witht Table of
 
 
 ## Table of Contents: 
-- [home 1](./home-1)
-- [Home 2](./home-2)
-- [Home 3](./home3)
-- [Link to Existing Page](./home-1)
+- [Alexis](./home-1)
+- [Ryan](./home-2)
+- [Jeff](./home3)
+- [Yaser](./home-1)
 
   ## Overview
 
