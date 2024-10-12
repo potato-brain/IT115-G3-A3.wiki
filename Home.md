@@ -1,22 +1,10 @@
 Welcome to the IT115-G3-A3 wiki!
-
-
-# Assignment 3 With ToC
-This is a test page for Team 3 Asignment #3: Building a wiki page witht Table of Content
-
+ ## Brief project overview...
 
 ## Table of Contents: 
 - [Alexis](./home-1)
 - [Ryan](./home-2)
 - [Jeff](./The-Evolution-of-Linux)
-- [Yaser](./home-1)
+- [Yaser](./The-Evolution-of-Windows-‐-Yaser)
 
-  ## Overview
-
-  Brief project overview...
-
-
-
-
-[The Evolution of Windows ‐ Yaser](https://github.com/potato-brain/IT115-G3-A3/wiki/The-Evolution-of-Windows-%E2%80%90-Yaser)
 An interesting journey of Windows OS started with the release of Windows 1.0 and continues to evolve with the most fresh design and enhanced productivity features of Windows 11 released in 2021.
