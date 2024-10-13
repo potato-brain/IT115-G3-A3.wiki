@@ -7,7 +7,7 @@ Here we could ad a bit of an introduccion to our topics or talk about whatever t
 This link shoul take you to Alexis' 
 
 - [Ryan](./Ryan)
-This link shoul take you to Ryans page
+Machine Learning and Neural Networks
 
 - [The Evolution of Linux -Jeff L.](./The-Evolution-of-Linux)
 Linux operating system thorughout the years has become one of the greatest O.S. in the world. I dare to say that there is no IT infrastructure in the world that does not use this open source operating system...
