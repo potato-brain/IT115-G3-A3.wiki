@@ -1,6 +1,6 @@
 Welcome to the IT115-G3-A3 wiki!
  ## Brief project overview...
-Here we could ad a bit of an introduccion to our topics or talk about whatever topic seems more reasonable...
+IT115 Group 3 Wiki Pages Covering the evolution of Windows, and Linux, as well as Machine Learning and high vs low level programming languages.
 
 ## Table of Contents: 
 - [Alexis](./Alexis)
