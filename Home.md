@@ -6,7 +6,7 @@ Here we could ad a bit of an introduccion to our topics or talk about whatever t
 - [Alexis](./Alexis)
 This link shoul take you to Alexis' 
 
-- [Machine Learning and Neural Networks - Ryan](./Ryan)
+- [Machine Learning and Neural Networks - Ryan](./Machine Learning)
 Teaching Computers to make decisions and classifications based on data.
 
 - [The Evolution of Linux -Jeff L.](./The-Evolution-of-Linux)
