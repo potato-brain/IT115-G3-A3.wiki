@@ -3,7 +3,7 @@ Welcome to the IT115-G3-A3 wiki!
 IT115 Group 3 Wiki Pages Covering the evolution of Windows, and Linux, as well as Machine Learning and high vs low level programming languages.
 
 ## Table of Contents: 
-- [Alexis](./Alexis)
+- [The Difference between High‐Level and Low‐Level Languages-Alexis](./Alexis)
 This link shoul take you to Alexis' 
 
 - [Machine Learning and Neural Networks - Ryan](./Machine-Learning)
