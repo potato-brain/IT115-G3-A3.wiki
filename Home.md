@@ -4,7 +4,7 @@ IT115 Group 3 Wiki Pages Covering the evolution of Windows, and Linux, as well a
 
 ## Table of Contents: 
 - [The Difference between High‐Level and Low‐Level Languages-Alexis](./The-Difference-between-High‐Level-and-Low‐Level-Languages)
-This link shoul take you to Alexis' 
+Explaining the differences of what makes a High-Level language and what makes a Low-Level language.
 
 - [Machine Learning and Neural Networks - Ryan](./Machine-Learning)
 Teaching Computers to make decisions and classifications based on data.
