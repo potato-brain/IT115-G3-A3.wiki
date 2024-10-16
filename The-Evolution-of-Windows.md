@@ -1,4 +1,4 @@
-##Introduction
+## Introduction
 
 The evolution of Microsoft Windows is an interesting journey that began in 1985 with Windows 1.0, a graphical user interface for MS-DOS. It was a modest start, featuring simple applications like Paint and Notepad. In 1990, Windows 3.0 introduced a more robust interface and improved performance, paving the way for widespread adoption.
 
