@@ -1,9 +1,9 @@
 ## Introduction
 
-The evolution of Microsoft Windows is an interesting journey that began in 1985 with Windows 1.0, a graphical user interface for MS-DOS. It was a modest start, featuring simple applications like Paint and Notepad. In 1990, Windows 3.0 introduced a more robust interface and improved performance, paving the way for widespread adoption.
+The evolution of Microsoft Windows is an interesting journey that began in 1985. Since its initial launch in 1985, Microsoft Windows has undergone nine significant versions. Now, more than 29 years later, the interface of Windows has transformed considerably, yet it retains a sense of familiarity with features that have endured through the years. This evolution has been accompanied by advancements in computing power and, more recently, a transition from traditional keyboard and mouse usage to touchscreen technology.
 
 ## Windows 1
-This is where it all started for Windows. The original Windows 1 was released in November 1985 and was Microsoft’s first true attempt at a graphical user interface in 16-bit.
+This is where it all started for Windows. The original Windows 1 was released in November 1985 and was Microsoft’s first true attempt at a graphical user interface in 16-bit. Windows 1.0, a graphical user interface (GUI) for MS-DOS, was a modest start, featuring simple applications like Paint and Notepad.
 
 ## Windows 2
 Two years after the release of Windows 1, Microsoft’s Windows 2 replaced it in December 1987. The big innovation for Windows 2 was that windows could overlap each other, and it also introduced the ability to minimise or maximise windows instead of “iconising” or “zooming”.
@@ -46,3 +46,7 @@ Most recently, Windows 11 released in 2021, offering a fresh design and enhanced
 
 ## Conclusion
 Each version reflects the changing landscape of technology and user needs, showcasing Microsoft's commitment to evolving its operating system. Throughout its history, Windows has maintained a significant market share, largely due to its extensive software ecosystem and compatibility with a wide range of hardware. Today, it remains a leading operating system, continually evolving to meet the needs of users worldwide.
+
+## Sources
+
+- [From Windows 1 to Windows 10: 29 years of Windows evolution](https://www.theguardian.com/technology/2014/oct/02/from-windows-1-to-windows-10-29-years-of-windows-evolution)
